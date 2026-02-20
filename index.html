@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechLearn — Master Top Tech Skills | Beginner to Pro</title>
+  <meta name="description" content="Learn Python, Java, C++, JavaScript, React, TypeScript, Node.js, Scala, AI/ML, RAG, and SQL — from beginner to pro. Free structured learning paths with curated resources." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Animated Background -->
+    <div class="bg-effects">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo" id="nav-logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Tech<span class="logo-accent">Learn</span></span>
+        </a>
+        <div class="nav-links" id="nav-links">
+          <a href="#" class="nav-link active" data-page="home">Home</a>
+          <a href="#" class="nav-link" data-page="courses">Courses</a>
+          <a href="#" class="nav-link" data-page="roadmap">Roadmaps</a>
+          <a href="#" class="nav-link" data-page="progress">My Progress</a>
+        </div>
+        <div class="nav-actions">
+          <button class="search-toggle" id="search-toggle" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="search-input" class="search-input" placeholder="Search courses, topics, skills..." autocomplete="off" />
+          <kbd class="search-kbd">ESC</kbd>
+        </div>
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- HOME PAGE -->
+      <section class="page page-home active" id="page-home">
+        <!-- Hero -->
+        <div class="hero">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>11 In-Demand Tech Skills</span>
+          </div>
+          <h1 class="hero-title">
+            Master Tech Skills<br/>
+            <span class="gradient-text">From Zero to Hero</span>
+          </h1>
+          <p class="hero-subtitle">
+            Structured learning paths from <strong>Beginner</strong> to <strong>Pro</strong> level. 
+            Learn Python, JavaScript, AI/ML, and more with curated roadmaps and real-world projects.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="explore-btn">
+              <span>Explore Courses</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn btn-glass" id="roadmap-btn">
+              <span>View Roadmaps</span>
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="11">0</span>
+              <span class="stat-label">Tech Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Skill Levels</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="150">0</span>
+              <span class="stat-label">Topics Covered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="100">0</span>
+              <span class="stat-label">% Free</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Skills Marquee -->
+        <div class="skills-marquee">
+          <div class="marquee-track">
+            <div class="marquee-item"><span class="marquee-icon">🐍</span> Python</div>
+            <div class="marquee-item"><span class="marquee-icon">☕</span> Java</div>
+            <div class="marquee-item"><span class="marquee-icon">⚡</span> C++</div>
+            <div class="marquee-item"><span class="marquee-icon">🔷</span> Scala</div>
+            <div class="marquee-item"><span class="marquee-icon">🟨</span> JavaScript</div>
+            <div class="marquee-item"><span class="marquee-icon">🟢</span> Node.js</div>
+            <div class="marquee-item"><span class="marquee-icon">⚛️</span> React.js</div>
+            <div class="marquee-item"><span class="marquee-icon">🔷</span> TypeScript</div>
+            <div class="marquee-item"><span class="marquee-icon">🤖</span> AI/ML</div>
+            <div class="marquee-item"><span class="marquee-icon">🔗</span> RAG</div>
+            <div class="marquee-item"><span class="marquee-icon">🗃️</span> SQL</div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-item"><span class="marquee-icon">🐍</span> Python</div>
+            <div class="marquee-item"><span class="marquee-icon">☕</span> Java</div>
+            <div class="marquee-item"><span class="marquee-icon">⚡</span> C++</div>
+            <div class="marquee-item"><span class="marquee-icon">🔷</span> Scala</div>
+            <div class="marquee-item"><span class="marquee-icon">🟨</span> JavaScript</div>
+            <div class="marquee-item"><span class="marquee-icon">🟢</span> Node.js</div>
+            <div class="marquee-item"><span class="marquee-icon">⚛️</span> React.js</div>
+            <div class="marquee-item"><span class="marquee-icon">🔷</span> TypeScript</div>
+            <div class="marquee-item"><span class="marquee-icon">🤖</span> AI/ML</div>
+            <div class="marquee-item"><span class="marquee-icon">🔗</span> RAG</div>
+            <div class="marquee-item"><span class="marquee-icon">🗃️</span> SQL</div>
+          </div>
+        </div>
+
+        <!-- Why TechLearn -->
+        <div class="features-section">
+          <h2 class="section-title">Why <span class="gradient-text">TechLearn</span>?</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>Structured Paths</h3>
+              <p>Clear Beginner → Intermediate → Pro progression for every skill. No guessing what to learn next.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🚀</div>
+              <h3>Project-Based</h3>
+              <p>Learn by building real-world projects at each level. Portfolio-ready by the time you finish.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📊</div>
+              <h3>Track Progress</h3>
+              <p>Mark topics as complete, track your journey, and see your growth across all skills.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🌐</div>
+              <h3>Curated Resources</h3>
+              <p>Best tutorials, docs, and videos hand-picked from the web. Quality over quantity.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Popular Courses Preview -->
+        <div class="popular-section">
+          <h2 class="section-title">Popular <span class="gradient-text">Skills</span></h2>
+          <div class="popular-grid" id="popular-grid">
+            <!-- Populated by JS -->
+          </div>
+          <div class="section-cta">
+            <button class="btn btn-primary" id="view-all-btn">
+              View All 11 Skills
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- COURSES PAGE -->
+      <section class="page page-courses" id="page-courses">
+        <div class="page-header">
+          <h1 class="page-title">All <span class="gradient-text">Courses</span></h1>
+          <p class="page-desc">Choose a skill and select your level — Beginner, Intermediate, or Pro</p>
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="language">Languages</button>
+            <button class="filter-btn" data-filter="framework">Frameworks</button>
+            <button class="filter-btn" data-filter="concept">AI & Data</button>
+          </div>
+        </div>
+        <div class="courses-grid" id="courses-grid">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- COURSE DETAIL PAGE -->
+      <section class="page page-course-detail" id="page-course-detail">
+        <div id="course-detail-content">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ROADMAP PAGE -->
+      <section class="page page-roadmap" id="page-roadmap">
+        <div class="page-header">
+          <h1 class="page-title">Learning <span class="gradient-text">Roadmaps</span></h1>
+          <p class="page-desc">Visual learning paths to guide your journey from beginner to pro</p>
+        </div>
+        <div class="roadmap-selector">
+          <select id="roadmap-select" class="roadmap-dropdown">
+            <option value="">Choose a skill...</option>
+          </select>
+        </div>
+        <div class="roadmap-container" id="roadmap-container">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- PROGRESS PAGE -->
+      <section class="page page-progress" id="page-progress">
+        <div class="page-header">
+          <h1 class="page-title">My <span class="gradient-text">Progress</span></h1>
+          <p class="page-desc">Track your learning journey across all skills and levels</p>
+        </div>
+        <div class="progress-overview" id="progress-overview">
+          <!-- Populated by JS -->
+        </div>
+        <div class="progress-details" id="progress-details">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Tech<span class="logo-accent">Learn</span></span>
+          <p class="footer-tagline">Master tech skills from beginner to pro.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Skills</h4>
+            <a href="#" data-course="python">Python</a>
+            <a href="#" data-course="javascript">JavaScript</a>
+            <a href="#" data-course="java">Java</a>
+            <a href="#" data-course="cpp">C++</a>
+          </div>
+          <div class="footer-col">
+            <h4>More Skills</h4>
+            <a href="#" data-course="reactjs">React.js</a>
+            <a href="#" data-course="typescript">TypeScript</a>
+            <a href="#" data-course="aiml">AI/ML</a>
+            <a href="#" data-course="sql">SQL</a>
+          </div>
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <a href="#" data-page="courses">All Courses</a>
+            <a href="#" data-page="roadmap">Roadmaps</a>
+            <a href="#" data-page="progress">My Progress</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 TechLearn. Built for learners, by learners.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/courses-data.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
